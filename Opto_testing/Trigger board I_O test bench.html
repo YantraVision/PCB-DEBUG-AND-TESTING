@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Trigger board I/O test bench</title>
-<meta name="claude:search" content="Interactive wiring diagram and simulator of a trigger board test bench. Flip input switches, watch 24 V pass through an optocoupler to register bits, and write output bits that light LEDs through an optorelay. Boards are drawn as stacked green and tan panels with a small command terminal.">
+<meta name="claude:search" content="Interactive wiring diagram and simulator of a trigger board test bench. Flip input switches, watch 24 V pass through an optocoupler to register bits, and write output bits that light LEDs through an optorelay. Every read and write command also has its own click button. Boards are drawn as stacked green and tan panels with a small command terminal.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#cdd0d1,#1b1e20);--ink:light-dark(#15181a,#eceeee);--wire:light-dark(#8a9093,#596064);--live:light-dark(#d3170b,#ff4a38);--sig:light-dark(#0b57b8,#63a8ff)}
@@ -47,17 +47,20 @@ button.c{background:#1d1c1b;color:#fff}.c small{display:block;font-size:13px}.c.
 .pc{background:#111314;color:#e9ecec;border-radius:8px;padding:14px}
 .pc form{display:flex;gap:8px;margin:10px 0}.pc input{flex:1;font-size:16px;min-height:44px;background:#000;color:#fff;border:1px solid #6b7275;border-radius:5px;padding:0 10px}
 .pc button{min-height:44px;border:1px solid #6b7275;border-radius:5px;background:#2a2f31;color:#fff;padding:0 13px;font-weight:600}.pc form button{background:#ffd21f;color:#111;border:0}
-.qk{display:flex;flex-wrap:wrap;gap:8px}pre{margin:12px 0 0;height:330px;overflow:auto;background:#000;border-radius:5px;padding:10px;font:13.5px/1.5 "JetBrains Mono",Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.qk{display:flex;flex-wrap:wrap;gap:8px}.pc h3{margin:14px 0 6px}.pc form{margin-top:0}.cm{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:6px}
+.pc .cm button{text-align:left;padding:5px 9px;min-height:50px;line-height:1.25;font-size:15px}.cm code{display:block;font-size:13px;font-weight:400;color:#c9d0d2}
+.pc .cm button.hi{background:#ff4a38;color:#1b0300;border-color:#ff4a38}.cm .hi code{color:#1b0300}.hint{font-size:14px;margin-top:6px;color:#c9d0d2}
+pre{margin:12px 0 0;height:230px;overflow:auto;background:#000;border-radius:5px;padding:10px;font:13.5px/1.5 "JetBrains Mono",Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
 .notes{margin-top:34px;display:grid;gap:22px 36px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}.notes ul,.notes ol{margin:8px 0 0;padding-left:20px}.notes li{margin-bottom:6px}
 @media(max-width:560px){.bits{grid-template-columns:repeat(4,minmax(0,1fr))}.bd{padding:10px}.two{gap:8px}.ch{grid-template-columns:minmax(0,1fr)}.c{padding:4px 6px;gap:7px}}
 </style>
 <div class="bench"><section aria-label="Wiring diagram">
 <div class="bd io"><header><h2>I/O board</h2><span>10 switches in, 10 LEDs with load resistors out</span></header>
-<div class="two"><div><h3>Input switches</h3><div class="ch" id="sw"></div></div><div><h3>Output LEDs</h3><div class="ch" id="led"></div></div></div></div>
-<div class="cb"><b class="d" data-i></b><span>Tagged wires<br>24 V side</span><b class="u" data-o></b></div>
+<div class="two"><div><h3>Input switches, 24 V</h3><div class="ch" id="sw"></div></div><div><h3>Output LEDs, 12 V</h3><div class="ch" id="led"></div></div></div></div>
+<div class="cb"><b class="d" data-i></b><span>Tagged wires<br>24 V in, 12 V out</span><b class="u" data-o></b></div>
 <div class="bd db"><header style="margin:0"><h2>DB37 distribution board</h2><span>Connects each DB37 pin to its own screw terminal</span></header></div>
-<div class="cb"><b class="d" data-i></b><span>DB37 cable<br>24 V side</span><b class="u" data-o></b></div>
-<div class="bd op"><header><h2>Optocoupler V3 board</h2><span>Light carries the signal, so 24 V never touches the FPGA</span></header>
+<div class="cb"><b class="d" data-i></b><span>DB37 cable<br>24 V in, 12 V out</span><b class="u" data-o></b></div>
+<div class="bd op"><header><h2>Optocoupler V3 board</h2><span>Light carries the signal, so 24 V and 12 V never touch the FPGA</span></header>
 <div class="two"><div><h3>Optocoupler (input)</h3>
 <svg id="oc" viewBox="0 0 300 170" role="img" aria-label="Optocoupler: 24 V lights an internal LED, which turns on a transistor on the logic side">
 <text x="8" y="20">24 V in</text><path class="w w1" d="M70 28V48M70 92V112"/><path class="lamp" d="M48 50H92L70 88Z"/><path class="w w1" d="M48 90H92"/>
@@ -65,11 +68,11 @@ button.c{background:#1d1c1b;color:#fff}.c small{display:block;font-size:13px}.c.
 <path class="w w2" d="M165 45V95M165 60L200 36V24M165 80L200 104V122"/><path d="M200 104L186 101L193 91Z" fill="#a9c9b8"/>
 <path d="M150 118V6" stroke="#fff" stroke-dasharray="5 6" opacity=".55"/><text x="208" y="118">To FPGA</text><text x="48" y="132">0 V</text><text x="150" y="156" text-anchor="middle" style="font-weight:400">isolation gap</text></svg><p id="oct" aria-live="polite"></p></div>
 <div><h3>Optorelay (output)</h3>
-<svg id="or" viewBox="0 0 300 170" role="img" aria-label="Optorelay: the FPGA lights an internal LED, which closes a contact on the 24 V side">
+<svg id="or" viewBox="0 0 300 170" role="img" aria-label="Optorelay: the FPGA lights an internal LED, which closes a contact on the 12 V side">
 <text x="190" y="20">From FPGA</text><path class="w w2" d="M230 28V48M230 92V112"/><path class="lamp" d="M208 50H252L230 88Z"/><path class="w w2" d="M208 90H252"/>
 <path class="ray" d="M196 58H168M176 51L167 58L176 65M196 80H168M176 73L167 80L176 87"/><path d="M152 118V6" stroke="#fff" stroke-dasharray="5 6" opacity=".55"/>
 <g transform="translate(-60 0)"><path class="w w1" d="M80 62H105M150 62H185"/><path class="w w1 arm" d="M105 62H150"/><circle cx="105" cy="62" r="5" fill="#fff"/><circle cx="150" cy="62" r="5" fill="#fff"/></g>
-<text x="8" y="96">Switched 24 V</text><text x="8" y="115">to LED load</text><text x="150" y="156" text-anchor="middle" style="font-weight:400">isolation gap</text></svg><p id="ort" aria-live="polite"></p></div></div></div>
+<text x="8" y="96">Switched 12 V</text><text x="8" y="115">to LED load</text><text x="150" y="156" text-anchor="middle" style="font-weight:400">isolation gap</text></svg><p id="ort" aria-live="polite"></p></div></div></div>
 <div class="cb lg"><b class="d" data-i></b><span>Ribbon cable, J7<br>logic side</span><b class="u" data-o></b></div>
 <div class="bd tb"><header><h2>Trigger board</h2><span>The FPGA holds each signal as one register bit</span></header>
 <div class="two"><div><h3>Input registers (read)</h3><div class="reg"><span class="mono" id="r1"></span><div class="bits" id="b1"></div></div><div class="reg"><span class="mono" id="r2"></span><div class="bits" id="b2"></div></div></div>
@@ -77,11 +80,14 @@ button.c{background:#1d1c1b;color:#fff}.c small{display:block;font-size:13px}.c.
 <div class="cb lg"><b class="d" data-i></b><span>USB / UART<br>to the PC</span><b class="u" data-o></b></div>
 </section>
 <section class="pc" aria-label="PC terminal"><h2>PC running reg_socket.py</h2>
-<form id="f"><input id="cmd" aria-label="Command" autocomplete="off" spellcheck="false" value="r 0x41270008"><button>Run</button></form>
-<div class="qk"><button id="rd">Read all inputs</button><button id="walk">Test outputs one by one</button><button id="off">All outputs off</button></div>
-<pre id="log" tabindex="0" aria-label="Terminal output"></pre></section></div>
+<h3>Read inputs</h3><div class="cm" id="rc"></div>
+<h3>Write outputs</h3><div class="cm" id="wc"></div><p class="hint">Each write turns on that output and turns the others off, as on the real board.</p>
+<pre id="log" tabindex="0" aria-label="Terminal output"></pre>
+<h3>Or type a command</h3><form id="f"><input id="cmd" aria-label="Command" autocomplete="off" spellcheck="false" value="r 0x41270008"><button>Run</button></form>
+<div class="qk"><button id="rd">Read both input registers</button><button id="walk">Test outputs one by one</button></div>
+</section></div>
 <div class="notes"><section><h2>Input path</h2><ol><li>Switch on puts 24 V on the line.</li><li>The optocoupler passes it to the FPGA as a logic signal.</li><li>One register bit changes.</li><li>The PC reads it as gnd or vcc.</li></ol></section>
-<section><h2>Output path</h2><ol><li>The PC writes a value to 0x41270000.</li><li>Each bit at 1 drives one optorelay.</li><li>The optorelay switches 24 V to the load.</li><li>The LED lights through its resistor.</li></ol></section>
+<section><h2>Output path</h2><ol><li>The PC writes a value to 0x41270000.</li><li>Each bit at 1 drives one optorelay.</li><li>The optorelay switches 12 V to the load.</li><li>The LED lights through its resistor.</li></ol></section>
 <section><h2>Still to confirm</h2><ul><li>Switch and LED order here follows the bit table. Match it to your wire tags.</li><li>encB has no known bit yet, so its switch changes no register.</li><li>Outputs 8 to 10 are not named in the debug guide.</li><li>The photo's colour bands look like 1 kΩ on seven LEDs and 560 Ω on three.</li></ul></section></div>
 </main>
 <script>{
@@ -105,7 +111,7 @@ function draw(){
  $('oct').textContent=`${n}: ${i?'24 V on, internal LED lit, transistor on.':'0 V, internal LED dark, transistor off.'} ${r?`Bit ${b} reads ${reg(r)>>b&1}.`:'Its register bit is not known yet.'}`;
  $('ort').textContent=`${OUT[s.o]}: bit ${s.o} is ${+o}, ${o?'internal LED lit, contact closed.':'internal LED dark, contact open.'}`;
  bits('b1',A);bits('b2',B);$('r1').textContent=`${hx(A)} = ${hx(reg(A),3)}`;$('r2').textContent=`${hx(B)} = ${hx(reg(B),3)}`;$('r3').textContent=`${hx(O)} = ${hx(s.out,2)}`;
- $('on').textContent='On now: '+(OUT.filter((_,b)=>s.out>>b&1).join(', ')||'none');
+ OUT.forEach((_,b)=>$('wc'+b).classList.toggle('hi',!!(s.out>>b&1)));$('on').textContent='On now: '+(OUT.filter((_,b)=>s.out>>b&1).join(', ')||'none');
 }
 const NM={[A]:'REG_SYSTEM_STATUS_AGGREGATE',[B]:'REG_STATUS_AGGREGATE1',[O]:'REG_MACHINE_STATUS_OUT'};
 const read=a=>{const v=a===O?s.out:reg(a);say(`${hx(a)} ${NM[a]} = ${hx(v)} (${v})`);IN.forEach(([n,r],i)=>r===a&&say(`    ${n}(${s.sw[i]?'vcc':'gnd'})`))};
@@ -121,7 +127,11 @@ function run(line){
 IN.forEach((_,i)=>$('s'+i).onclick=()=>{s.sw[i]=!s.sw[i];s.i=i;draw()});
 OUT.forEach((_,b)=>$('o'+b).onclick=()=>{stop();s.o=b;const v=s.out^1<<b;run(`w ${hx(O)} 0x${v.toString(16).toUpperCase()}`)});
 $('f').onsubmit=e=>{e.preventDefault();stop();const l=$('cmd').value.trim().replace(/^(sudo\s+)?(python3?\s+)?(\S*reg_socket\.py\s+)?/,'');if(l)run(l)};
-$('rd').onclick=()=>run(`r ${hx(A)} ${hx(B)}`);$('off').onclick=()=>{stop();run(`w ${hx(O)} 0x0`)};
+$('rd').onclick=()=>run(`r ${hx(A)} ${hx(B)}`);
+const go=l=>{stop();$('cmd').value=l;run(l)};
+$('rc').innerHTML=[[A,'Status inputs, encA, Proxy'],[B,'e2e_proxy, Flap_detect']].map(([a,n],i)=>`<button id="rc${i}" data-c="r ${hx(a)}">${n}<code>r ${hx(a)}</code></button>`).join('');
+$('wc').innerHTML=[...OUT,'All outputs off'].map((n,b)=>{const c=`w ${hx(O)} 0x${(b<7?1<<b:0).toString(16)}`;return`<button id="wc${b}" data-c="${c}">${n}<code>${c}</code></button>`}).join('');
+document.querySelectorAll('.cm button').forEach(e=>e.onclick=()=>go(e.dataset.c));
 $('walk').onclick=()=>{if(timer)return stop();let b=0;const go=()=>{if(b>6){stop();return run(`w ${hx(O)} 0x0`)}run(`w ${hx(O)} 0x${(1<<b++).toString(16)}`)};go();timer=setInterval(go,1100);$('walk').textContent='Stop test'};
 const start=d=>{const fresh=!d?.sw;if(!fresh){s={...s,...d.s,sw:d.sw};$('cmd').value=d.cmd}draw();fresh?run(`r ${hx(A)}`):say('')};
 const h=window.claude?.hot;h?.snapshot?.(()=>({sw:s.sw,s,cmd:$('cmd').value}));h?.ready?h.ready(start):start(h?.data??{});

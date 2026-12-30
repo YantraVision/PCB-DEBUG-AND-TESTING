@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Trigger board 3D setup</title>
-<meta name="claude:search" content="Interactive 3D diagram of a trigger board test bench. Rotate and zoom around an I/O board, DB37 distribution board, optocoupler and optorelay board, trigger board, PC and 24 V supply on a grey bench. Moving yellow and blue arrows show the input and output signal paths.">
+<meta name="claude:search" content="Interactive 3D diagram of a trigger board test bench. Rotate and zoom around an I/O board, DB37 distribution board, optocoupler and optorelay board, trigger board, PC, board supply and a dual bench supply for the I/O board on a grey bench. Moving yellow and blue arrows show the input and output signal paths.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap">
 <style>
 :root{color-scheme:dark}*{box-sizing:border-box;min-width:0}html,body{height:100%}
@@ -16,7 +16,7 @@ footer{padding:10px 18px 14px;background:#1c2022}#info{min-height:3em;max-width:
 :focus-visible{outline:3px solid #fff;outline-offset:2px}@media(max-width:600px){.lb{font-size:13px;padding:4px 6px}}
 </style></head><body>
 <header><h1>Trigger board 3D setup</h1><p>Drag to rotate, scroll or pinch to zoom, tap a label for details.</p></header>
-<div id="v" role="img" aria-label="3D model: I/O board, DB37 distribution board, Optocoupler V3 board, trigger board and PC connected in a chain, with a 24 V supply"></div>
+<div id="v" role="img" aria-label="3D model: I/O board, DB37 distribution board, Optocoupler V3 board, trigger board and PC connected in a chain, with a board supply and a dual bench supply for the I/O board"></div>
 <footer><p id="info" aria-live="polite"></p><div class="b"><button id="all">Overall view</button><button id="top">Top view</button><button class="i" id="pi" aria-pressed="true">Input path</button><button class="o" id="po" aria-pressed="true">Output path</button></div></footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
@@ -27,7 +27,7 @@ if(R){
 const K=c=>new T.Color(c).convertSRGBToLinear(),S=new T.Scene();S.background=new T.Color('#2b3033');const cam=new T.PerspectiveCamera(36,1,.1,200),C=new T.OrbitControls(cam,R.domElement);
 v.append(R.domElement);R.setPixelRatio(Math.min(devicePixelRatio,2));R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.outputEncoding=T.sRGBEncoding;
 C.enableDamping=true;C.maxPolarAngle=1.5;C.minDistance=5;C.maxDistance=70;
-S.add(new T.HemisphereLight('#ffffff','#8a9498',1));const sun=new T.DirectionalLight('#fff3df',1.25);sun.position.set(-8,18,9);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-14,right:14,top:14,bottom:-14});sun.shadow.bias=-.0006;S.add(sun);
+S.add(new T.HemisphereLight('#ffffff','#8a9498',1));const sun=new T.DirectionalLight('#fff3df',1.25);sun.position.set(-8,18,9);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-18,right:16,top:14,bottom:-14});sun.shadow.bias=-.0006;S.add(sun);
 const mats={},M=(c,o)=>mats[c+(o||'')]||(mats[c+(o||'')]=new T.MeshStandardMaterial({color:K(c),roughness:.6,metalness:o==='m'?.35:.05,emissive:o==='e'?K(c):'#000',emissiveIntensity:.8}));
 const add=(g,p,m,x,y,z)=>{const o=new T.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;p.add(o);return o};
 const box=(p,w,h,d,c,x,y,z,o)=>add(new T.BoxGeometry(w,h,d),p,M(c,o),x,y,z);
@@ -38,7 +38,7 @@ const G=(x,y,z)=>{const g=new T.Group();g.position.set(x,y,z);S.add(g);return g}
 const holes=(p,w,d)=>[[-1,-1],[1,-1],[-1,1],[1,1]].forEach(([a,b])=>{cyl(p,.13,.13,'#d9b04a',a*(w/2-.22),0,b*(d/2-.22),'m');cyl(p,.07,.14,'#22282a',a*(w/2-.22),0,b*(d/2-.22))});
 const screw=(p,x,z,y=0,n=2)=>{box(p,.36*n,.42,.45,'#3fa05a',x,.27+y,z);for(let i=0;i<n;i++)cyl(p,.11,.04,'#c9ced0',x+(i-(n-1)/2)*.36,.49+y,z,'m')};
 // bench
-const mat=box(S,23,.3,19,'#7d8689',-.6,-.15,-.6);mat.castShadow=false;box(S,23,.5,1.2,'#d8b27c',-.6,-.25,9.5);
+const mat=box(S,28,.3,19,'#7d8689',-2.9,-.15,-.6);mat.castShadow=false;box(S,28,.5,1.2,'#d8b27c',-2.9,-.25,9.5);
 // I/O board
 const io=G(-4.6,.35,4.6);
 const perf=(x,y,out)=>{const g=new T.Group();g.position.set(x,y,0);io.add(g);box(g,4.3,.12,3.4,'#b8772f',0,0,0);
@@ -76,7 +76,22 @@ for(let i=0;i<10;i++){const z=2.95+i*.33,a=-8.45+i*.35,b=-3.9+i*.35;wire([[a,.6,
 wire([[4.7,.77,1.5],[4.75,.95,1],[4.85,.95,.6],[4.9,.7,.1]],.2,'#17191b');
 for(let i=0;i<20;i++){const z=-4.65+i*.1;wire([[3.1,.9,z+.0],[2.5,1.35,z],[1.4,1.3,z-.02],[.3,.9,z+.18-.0]],.05,i?'#bfc5c8':'#b03ab8')}
 wire([[-3.4,.5,-3.5],[-4.2,.75,-3.5],[-5.2,.15,-3.2],[-6.2,.14,-3],[-6.9,.25,-3.6]],.09,'#17191b');
-[['#d42a1e',0],['#191c1e',.16]].forEach(([c,k])=>{wire([[1+k,.4,-7.1],[.6+k,.12,-6.3],[-2,.1,-6+k],[-4.1+k,.1,-4.6],[-4+k,.12,-1.4],[-2.95+k,.6,-1.7]],.055,c);wire([[1.6+k,.4,-7.1],[2.4+k,.12,-6.2],[5,.12,-6.2+k],[6.4+k,.7,-5.1]],.055,c);wire([[2+k,.4,-7.1],[1.75+k,.1,-6],[1.7+k,.08,-3],[1.4+k,.08,0],[-3,.08,.9+k],[-9.4+k,.1,1.6],[-9.4+k,.3,2.8],[-8.6+k,.6,3.2]],.055,c)});
+[['#d42a1e',0],['#191c1e',.16]].forEach(([c,k])=>{wire([[1+k,.4,-7.1],[.6+k,.12,-6.3],[-2,.1,-6+k],[-4.1+k,.1,-4.6],[-4+k,.12,-1.4],[-2.95+k,.6,-1.7]],.055,c);wire([[1.6+k,.4,-7.1],[2.4+k,.12,-6.2],[5,.12,-6.2+k],[6.4+k,.7,-5.1]],.055,c);});
+// dual bench supply for the I/O board
+const bs=G(-13,0,3.4);box(bs,3.4,3.5,4.4,'#b9b6ab',0,1.85,0);box(bs,3.5,3.6,.18,'#c4c1b6',0,1.86,2.25);for(const a of[-1,1])for(const b of[-1,1])cyl(bs,.18,.12,'#22282a',a*1.4,.05,b*1.8);
+box(bs,.4,.16,2.4,'#1b1e20',0,3.95,0);for(const a of[-1,1])box(bs,.4,.4,.3,'#1b1e20',0,3.75,a*1.1);
+const dc=document.createElement('canvas');dc.width=600;dc.height=300;const d=dc.getContext('2d');d.fillStyle='#050807';d.fillRect(0,0,600,300);d.textAlign='center';d.font='700 34px sans-serif';d.fillStyle='#ff4a3c';d.fillText('A',150,48);d.fillText('B',450,48);d.fillStyle='#b8ff3c';d.font='700 88px monospace';d.fillText('23.3',150,142);d.fillText('12.0',450,142);d.font='700 74px monospace';d.fillText('0.00',150,246);d.fillText('0.00',450,246);d.font='600 30px sans-serif';for(const X of[262,562]){d.fillText('V',X,142);d.fillText('A',X,246)}
+const dt=new T.CanvasTexture(dc);dt.encoding=T.sRGBEncoding;const ds=new T.Mesh(new T.PlaneGeometry(2.9,1.4),new T.MeshBasicMaterial({map:dt}));ds.position.set(0,2.75,2.35);bs.add(ds);
+[-1.2,-.8,.8,1.2].forEach(a=>{const k=cyl(bs,.13,.14,'#c9ccc8',a,1.55,2.4);k.rotation.x=Math.PI/2});
+const post=[-1.25,-.55,.55,1.25];post.forEach((a,i)=>{const k=cyl(bs,.17,.4,i%2?'#17191b':'#e0301e',a,.75,2.5);k.rotation.x=Math.PI/2});
+const PX=i=>-13+post[i],red='#d42a1e',blk='#191c1e';
+box(S,.45,.4,.75,'#7fcf4a',-9.2,.62,4.3);
+wire([[PX(0),.75,6.1],[PX(0)+.05,.2,6.7],[-12.9,.1,7.05],[-11,.1,6.7],[-10.2,.2,5],[-9.4,.62,4.15]],.06,red);
+wire([[PX(1),.75,6.1],[PX(1)+.05,.2,6.6],[-12.6,.1,6.85],[-11.1,.1,6.45],[-10.4,.2,5.1],[-9.4,.62,4.45]],.06,blk);
+wire([[PX(1),.72,6.12],[PX(1)+.1,.25,7],[-12.4,.1,8.2],[-6,.1,8.25],[.5,.1,8],[2.2,.3,6.9],[3,.72,6.15]],.05,blk);
+wire([[PX(2),.75,6.1],[PX(2)+.05,.2,6.8],[-11.7,.12,7.45]],.055,red);wire([[PX(3),.75,6.1],[PX(3)+.02,.2,6.8],[-11.6,.12,7.45]],.055,blk);
+wire([[-11.75,.14,7.4],[-10.5,.13,7.6],[-6,.13,7.6],[-1.2,.13,7.5],[.3,.14,7.1]],.12,blk);
+wire([[.25,.16,7.12],[1.2,.3,6.8],[2.3,1.1,6.3],[3.45,1,6.2]],.055,red);wire([[.25,.16,7.12],[.7,.2,6.5],[.5,.6,5.6],[-.25,.9,5.1]],.055,blk);
 // signal paths
 const inP=curve([[-6.9,1.1,5.7],[-6.9,1.3,3.4],[-5.6,1,1.8],[-1,.95,1.2],[1.6,1.2,2.6],[3.2,1.55,3.9],[4.3,1.5,3.2],[4.4,1.6,1.2],[4.5,1.45,-.6],[4.4,1.2,-2.9],[3.1,1.6,-3.9],[1.7,1.85,-3.9],[.2,1.5,-3.7],[-1.5,1.05,-3.6],[-3.4,1.2,-3.9],[-5.2,.8,-3.6],[-6.9,.8,-3.6]]);
 const outP=curve([[-6.8,.8,-2.9],[-5.2,.7,-2.7],[-3.4,1.1,-3],[-1.5,1.05,-2.9],[.2,1.5,-3],[1.7,1.85,-3.1],[3.1,1.6,-3.1],[5.2,1.2,-2.5],[5.3,1.45,-.6],[5.2,1.6,1.2],[5,1.5,3.6],[3.5,1.65,4.8],[1.9,1.7,4.1],[.6,1.5,2.9],[-1.2,1.6,2.8],[-2.3,1.6,4],[-2.3,1.45,5.7]]);
@@ -84,10 +99,10 @@ const flow=(c,col)=>{const g=new T.Group(),m=new T.MeshBasicMaterial({color:K(co
 const F={pi:flow(inP,'#ffc21a'),po:flow(outP,'#4cc8ff')};
 for(const k in F)$(k).onclick=()=>{const g=F[k].g;g.visible=!g.visible;$(k).setAttribute('aria-pressed',g.visible)};
 // labels
-const SH=['Inputs','Outputs','DB37 board','Optocoupler','Trigger','PC','24 V'],L=[['I/O board: inputs',[-6.9,1.5,5],'10 switches and 10 LEDs. Each switch sends 24 V to one optocoupler input.'],['I/O board: outputs',[-2.3,1.9,5],'10 LEDs with resistors, used as the load for the optorelays.'],['DB37 distribution board',[4.6,1.8,5],'Connects each pin of the DB37 cable to its own screw terminal, where the tagged I/O wires go.'],['Optocoupler V3',[5.3,1.6,-3.2],'Optocouplers bring the 24 V inputs down to logic level. Optorelays let the FPGA switch the 24 V outputs. Both use light, so the two sides stay isolated.'],['Trigger board',[-1.4,1.4,-3.4],'The FPGA holds each signal as a register bit: inputs in 0x41270008 and 0x43C00100, outputs in 0x41270000.'],['PC',[-8.7,3.1,-4.9],'Runs reg_socket.py to read the inputs and write the outputs over USB / UART.'],['24 V supply',[1.7,1.5,-8.2],'Red and black wires feed the bench. Check the supply rating of each board before you connect it.']];
+const SH=['In 24 V','Out 12 V','DB37 board','Optocoupler','Trigger','PC','12 V','I/O supply'],L=[['I/O board: inputs, 24 V',[-6.9,1.5,5],'10 switches and 10 LEDs. Each switch sends 24 V to one optocoupler input.'],['I/O board: outputs, 12 V',[-2.3,1.9,5],'10 LEDs with resistors, used as the 12 V load for the optorelays.'],['DB37 distribution board',[4.6,1.8,5],'Connects each pin of the DB37 cable to its own screw terminal, where the tagged I/O wires go.'],['Optocoupler V3',[5.3,1.6,-3.2],'Optocouplers bring the 24 V inputs down to logic level. Optorelays let the FPGA switch the 12 V outputs. Both use light, so the two sides stay isolated.'],['Trigger board',[-1.4,1.4,-3.4],'The FPGA holds each signal as a register bit: inputs in 0x41270008 and 0x43C00100, outputs in 0x41270000.'],['PC',[-8.7,3.1,-4.9],'Runs reg_socket.py to read the inputs and write the outputs over USB / UART.'],['Board supply: 12 V',[1.7,1.5,-8.2],'Feeds 12 V to the trigger board and the Optocoupler V3 board.'],['I/O supply: 24 V and 12 V',[-13,4.3,3.4],'Scientific PSD3205. Channel A is the 24 V input supply for the switches (the display reads 23.3 V). Channel B is the 12 V output supply: + to the DB37 board, − to the output LED board.']];
 let goal=null;const els=L.map(([n,p,t])=>{const b=document.createElement('button');b.className='lb';b.textContent=n;b.setAttribute('aria-pressed','false');b.onclick=()=>{pick(b,t);const q=V(p);q.y=.5;goal={t:q,p:q.clone().add(new T.Vector3(0,7.5,8.5).multiplyScalar(cam.aspect<.9?1.3:1))}};v.append(b);return{b,p:V(p)}});
 const pick=(b,t)=>{els.forEach(e=>e.b.setAttribute('aria-pressed',e.b===b));$('info').textContent=t||DEF};
-const home=top=>{const t=new T.Vector3(-1.1,0,-.8),k=Math.max(1,1.42/cam.aspect);return{t,p:t.clone().add(top?new T.Vector3(0,27*k,.01):new T.Vector3(-1.5,17.6,16.2).multiplyScalar(k))}};
+const home=top=>{const t=new T.Vector3(-3.2,0,.7),k=Math.max(1.06,1.72/cam.aspect);return{t,p:t.clone().add(top?new T.Vector3(0,27*k,.01):new T.Vector3(-1.5,17.6,16.2).multiplyScalar(k))}};
 $('all').onclick=()=>{pick();goal=home()};$('top').onclick=()=>{pick();goal=home(true)};C.addEventListener('start',()=>{goal=null;moved=true});
 let moved=false,w,h;const size=()=>{w=v.clientWidth;h=v.clientHeight;if(!w||!h)return;R.setSize(w,h);els.forEach((e,i)=>e.b.textContent=w<600?SH[i]:L[i][0]);cam.aspect=w/h;cam.updateProjectionMatrix();if(!moved&&!goal){const o=home();cam.position.copy(o.p);C.target.copy(o.t)}};const ro=new ResizeObserver(size);ro.observe(v);size();
 const still=matchMedia('(prefers-reduced-motion:reduce)'),q=new T.Vector3();
