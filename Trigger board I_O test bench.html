@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trigger board I/O test bench</title>
+<meta name="claude:search" content="Interactive wiring diagram and simulator of a trigger board test bench. Flip input switches, watch 24 V pass through an optocoupler to register bits, and write output bits that light LEDs through an optorelay. Boards are drawn as stacked green and tan panels with a small command terminal.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#cdd0d1,#1b1e20);--ink:light-dark(#15181a,#eceeee);--wire:light-dark(#8a9093,#596064);--live:light-dark(#d3170b,#ff4a38);--sig:light-dark(#0b57b8,#63a8ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:auto;padding:28px max(16px,3vw) 48px}
+h1{font-size:clamp(32px,4.4vw,46px);line-height:1.05;margin:0 0 8px;font-weight:700}
+h2{font-size:20px;line-height:1.2;margin:0;font-weight:700}h3{font-size:16px;margin:0 0 8px;font-weight:600}
+p{margin:0;max-width:68ch}code,.mono,input{font-family:"JetBrains Mono",Consolas,monospace}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid #ffd21f;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><main>
+<h1>Trigger board I/O test bench</h1>
+<p>Flip a switch to send 24 V in. Click an output bit to light an LED. This is a simulation and is not connected to the real board.</p>
+<style>
+.bench{display:grid;gap:24px;margin-top:22px;align-items:start}
+@media(min-width:1000px){.bench{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr)}.pc{position:sticky;top:16px}}
+.bd{border-radius:8px;padding:14px;color:#fff;box-shadow:0 3px 0 #0005}
+.bd>header{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:baseline;margin-bottom:10px}.bd>header span{font-size:15px}
+.io{background:#cf9250;color:#1d1105}.db{background:#1c7446}.op,.tb{background:#0c4f30}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.ch{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:6px}
+.c{display:flex;gap:9px;align-items:center;min-height:48px;padding:4px 8px;border:0;border-radius:5px;background:#0000001f;text-align:left;line-height:1.2;font-size:15px;width:100%}
+button.c{background:#1d1c1b;color:#fff}.c small{display:block;font-size:13px}.c.sel{box-shadow:0 0 0 2px #fff}
+.c i{flex:none;width:17px;height:17px;border-radius:50%;background:#7a1a12;border:1px solid #0006}.c.on i{background:#ff3423;box-shadow:0 0 0 3px #ffd9d3,0 0 14px 4px #ff3423}
+.c.na{outline:1px dashed #1d110580}.c.na i{background:#8b6a4c}
+.cb{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;height:62px;text-align:center;font-size:14px;font-weight:500;line-height:1.2}
+.cb b{justify-self:center;position:relative;width:6px;height:100%;background:var(--wire)}
+.cb b::after{content:"";position:absolute;left:-6px;border:9px solid transparent}
+.cb .d::after{bottom:-2px;border-top:12px solid var(--k,var(--wire));border-bottom:0}.cb .u::after{top:-2px;border-bottom:12px solid var(--k,var(--wire));border-top:0}
+.cb b.on{--k:var(--live);background:repeating-linear-gradient(var(--k) 0 9px,transparent 9px 15px);background-size:100% 15px;animation:dn .5s linear infinite}.cb.lg b.on{--k:var(--sig)}.cb .u.on{animation-direction:reverse}
+@keyframes dn{to{background-position:0 15px}}
+.op svg{width:100%;max-width:300px;height:auto;display:block;margin:auto}.op p{font-size:15px;margin-top:6px}
+.op text{font:600 15px Barlow,sans-serif;fill:#fff}
+.w{stroke:#a9c9b8;stroke-width:3;fill:none}.on .w1{stroke:#ff6a58}.on .w2{stroke:#8cc0ff}.ray{stroke:#ffd21f;stroke-width:3;opacity:0}.on .ray{opacity:1}.lamp{fill:#0c4f30;stroke:#a9c9b8;stroke-width:3}.on .lamp{fill:#ffd21f}
+.arm{transition:transform .2s;transform-origin:150px 62px;transform:rotate(-28deg)}.on .arm{transform:none}
+.reg{margin-bottom:12px}.reg .mono{font-size:14px;overflow-wrap:anywhere}
+.bits{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;margin-top:5px}
+.bt{border:0;border-radius:3px;background:#07331f;color:#cfe3d8;text-align:center;font:600 16px/1.15 "JetBrains Mono",monospace;padding:4px 0}.bt small{display:block;font-size:13px;font-weight:400}
+.bt.nm{background:#dfe9e3;color:#0b2417}.bt.sel{box-shadow:0 0 0 2px #ffd21f}
+.obits{grid-template-columns:repeat(auto-fill,minmax(40px,1fr))}.obits .bt{min-height:48px}.obits .bt.hi{background:#ff4a38;color:#1b0300}
+.pc{background:#111314;color:#e9ecec;border-radius:8px;padding:14px}
+.pc form{display:flex;gap:8px;margin:10px 0}.pc input{flex:1;font-size:16px;min-height:44px;background:#000;color:#fff;border:1px solid #6b7275;border-radius:5px;padding:0 10px}
+.pc button{min-height:44px;border:1px solid #6b7275;border-radius:5px;background:#2a2f31;color:#fff;padding:0 13px;font-weight:600}.pc form button{background:#ffd21f;color:#111;border:0}
+.qk{display:flex;flex-wrap:wrap;gap:8px}pre{margin:12px 0 0;height:330px;overflow:auto;background:#000;border-radius:5px;padding:10px;font:13.5px/1.5 "JetBrains Mono",Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.notes{margin-top:34px;display:grid;gap:22px 36px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}.notes ul,.notes ol{margin:8px 0 0;padding-left:20px}.notes li{margin-bottom:6px}
+@media(max-width:560px){.bits{grid-template-columns:repeat(4,minmax(0,1fr))}.bd{padding:10px}.two{gap:8px}.ch{grid-template-columns:minmax(0,1fr)}.c{padding:4px 6px;gap:7px}}
+</style>
+<div class="bench"><section aria-label="Wiring diagram">
+<div class="bd io"><header><h2>I/O board</h2><span>10 switches in, 10 LEDs with load resistors out</span></header>
+<div class="two"><div><h3>Input switches</h3><div class="ch" id="sw"></div></div><div><h3>Output LEDs</h3><div class="ch" id="led"></div></div></div></div>
+<div class="cb"><b class="d" data-i></b><span>Tagged wires<br>24 V side</span><b class="u" data-o></b></div>
+<div class="bd db"><header style="margin:0"><h2>DB37 distribution board</h2><span>Connects each DB37 pin to its own screw terminal</span></header></div>
+<div class="cb"><b class="d" data-i></b><span>DB37 cable<br>24 V side</span><b class="u" data-o></b></div>
+<div class="bd op"><header><h2>Optocoupler V3 board</h2><span>Light carries the signal, so 24 V never touches the FPGA</span></header>
+<div class="two"><div><h3>Optocoupler (input)</h3>
+<svg id="oc" viewBox="0 0 300 170" role="img" aria-label="Optocoupler: 24 V lights an internal LED, which turns on a transistor on the logic side">
+<text x="8" y="20">24 V in</text><path class="w w1" d="M70 28V48M70 92V112"/><path class="lamp" d="M48 50H92L70 88Z"/><path class="w w1" d="M48 90H92"/>
+<path class="ray" d="M104 58H138M130 51L139 58L130 65M104 80H138M130 73L139 80L130 87"/>
+<path class="w w2" d="M165 45V95M165 60L200 36V24M165 80L200 104V122"/><path d="M200 104L186 101L193 91Z" fill="#a9c9b8"/>
+<path d="M150 118V6" stroke="#fff" stroke-dasharray="5 6" opacity=".55"/><text x="208" y="118">To FPGA</text><text x="48" y="132">0 V</text><text x="150" y="156" text-anchor="middle" style="font-weight:400">isolation gap</text></svg><p id="oct" aria-live="polite"></p></div>
+<div><h3>Optorelay (output)</h3>
+<svg id="or" viewBox="0 0 300 170" role="img" aria-label="Optorelay: the FPGA lights an internal LED, which closes a contact on the 24 V side">
+<text x="190" y="20">From FPGA</text><path class="w w2" d="M230 28V48M230 92V112"/><path class="lamp" d="M208 50H252L230 88Z"/><path class="w w2" d="M208 90H252"/>
+<path class="ray" d="M196 58H168M176 51L167 58L176 65M196 80H168M176 73L167 80L176 87"/><path d="M152 118V6" stroke="#fff" stroke-dasharray="5 6" opacity=".55"/>
+<g transform="translate(-60 0)"><path class="w w1" d="M80 62H105M150 62H185"/><path class="w w1 arm" d="M105 62H150"/><circle cx="105" cy="62" r="5" fill="#fff"/><circle cx="150" cy="62" r="5" fill="#fff"/></g>
+<text x="8" y="96">Switched 24 V</text><text x="8" y="115">to LED load</text><text x="150" y="156" text-anchor="middle" style="font-weight:400">isolation gap</text></svg><p id="ort" aria-live="polite"></p></div></div></div>
+<div class="cb lg"><b class="d" data-i></b><span>Ribbon cable, J7<br>logic side</span><b class="u" data-o></b></div>
+<div class="bd tb"><header><h2>Trigger board</h2><span>The FPGA holds each signal as one register bit</span></header>
+<div class="two"><div><h3>Input registers (read)</h3><div class="reg"><span class="mono" id="r1"></span><div class="bits" id="b1"></div></div><div class="reg"><span class="mono" id="r2"></span><div class="bits" id="b2"></div></div></div>
+<div><h3>Output register (click a bit)</h3><div class="reg"><span class="mono" id="r3"></span><div class="bits obits" id="b3"></div></div><p id="on" style="font-size:15px"></p></div></div></div>
+<div class="cb lg"><b class="d" data-i></b><span>USB / UART<br>to the PC</span><b class="u" data-o></b></div>
+</section>
+<section class="pc" aria-label="PC terminal"><h2>PC running reg_socket.py</h2>
+<form id="f"><input id="cmd" aria-label="Command" autocomplete="off" spellcheck="false" value="r 0x41270008"><button>Run</button></form>
+<div class="qk"><button id="rd">Read all inputs</button><button id="walk">Test outputs one by one</button><button id="off">All outputs off</button></div>
+<pre id="log" tabindex="0" aria-label="Terminal output"></pre></section></div>
+<div class="notes"><section><h2>Input path</h2><ol><li>Switch on puts 24 V on the line.</li><li>The optocoupler passes it to the FPGA as a logic signal.</li><li>One register bit changes.</li><li>The PC reads it as gnd or vcc.</li></ol></section>
+<section><h2>Output path</h2><ol><li>The PC writes a value to 0x41270000.</li><li>Each bit at 1 drives one optorelay.</li><li>The optorelay switches 24 V to the load.</li><li>The LED lights through its resistor.</li></ol></section>
+<section><h2>Still to confirm</h2><ul><li>Switch and LED order here follows the bit table. Match it to your wire tags.</li><li>encB has no known bit yet, so its switch changes no register.</li><li>Outputs 8 to 10 are not named in the debug guide.</li><li>The photo's colour bands look like 1 kΩ on seven LEDs and 560 Ω on three.</li></ul></section></div>
+</main>
+<script>{
+const $=i=>document.getElementById(i),A=0x41270008,B=0x43C00100,O=0x41270000,hx=(v,n=8)=>'0x'+v.toString(16).toUpperCase().padStart(n,'0');
+// name, register, bit, bit value at VCC
+const IN=[['e2e_proxy',B,10,0],['Flap_detect',B,11,0],['Bad_conveyor',A,3,0],['Double_carton',A,5,1],['Feeder_Status',A,6,1],['Transport_Status',A,7,1],['Machine_Status',A,8,1],['Proxy',A,11,0],['encA',A,10,0],['encB',0,-1,1]];
+const OUT=['WatchDog','Do stop on error','Feeder on/off','Slow speed','Sync error','Golden on/off','Inspection on/off'];
+let s={sw:IN.map((_,i)=>i===3),out:1,i:3,o:0,log:''},timer=0;
+const reg=a=>IN.reduce((v,[,r,b,h],i)=>r===a&&(s.sw[i]?h:1-h)?v|1<<b:v,0);
+const say=t=>{s.log=(s.log+t+'\n').slice(-6000);$('log').textContent=s.log;$('log').scrollTop=1e6};
+$('sw').innerHTML=IN.map(([n],i)=>`<button class="c" role="switch" id="s${i}"><i></i><span>${n}<small></small></span></button>`).join('');
+$('led').innerHTML=Array.from({length:10},(_,i)=>`<div class="c${OUT[i]?'':' na'}" id="l${i}"><i></i><span>${OUT[i]||'Output '+(i+1)}<small>${OUT[i]?'':'not in guide'}</small></span></div>`).join('');
+$('b3').innerHTML=OUT.map((n,b)=>`<button class="bt nm" id="o${b}" aria-label="Bit ${b}, ${n}"></button>`).reverse().join('');
+const bits=(el,a)=>{const v=reg(a);$(el).innerHTML=Array.from({length:12},(_,k)=>{const b=11-k,i=IN.findIndex(x=>x[1]===a&&x[2]===b);return`<div class="bt${i<0?'':' nm'}${i===s.i?' sel':''}" title="${i<0?'other signal':IN[i][0]}">${v>>b&1}<small>${b}</small></div>`}).join('')};
+function draw(){
+ IN.forEach((x,i)=>{const e=$('s'+i),on=s.sw[i];e.className='c'+(on?' on':'')+(i===s.i?' sel':'');e.setAttribute('aria-checked',on);e.querySelector('small').textContent=on?'24 V (vcc)':'0 V (gnd)'});
+ OUT.forEach((n,b)=>{const on=s.out>>b&1;$('l'+b).className='c'+(on?' on':'')+(b===s.o?' sel':'');$('l'+b).querySelector('small').textContent=on?'LED on':'LED off';const e=$('o'+b);e.className='bt nm'+(on?' hi':'')+(b===s.o?' sel':'');e.innerHTML=`${on}<small>${b}</small>`;e.setAttribute('aria-pressed',!!on)});
+ const i=s.sw[s.i],o=!!(s.out>>s.o&1),[n,r,b]=IN[s.i];
+ document.querySelectorAll('[data-i]').forEach(e=>e.classList.toggle('on',i));document.querySelectorAll('[data-o]').forEach(e=>e.classList.toggle('on',o));
+ $('oc').classList.toggle('on',i);$('or').classList.toggle('on',o);
+ $('oct').textContent=`${n}: ${i?'24 V on, internal LED lit, transistor on.':'0 V, internal LED dark, transistor off.'} ${r?`Bit ${b} reads ${reg(r)>>b&1}.`:'Its register bit is not known yet.'}`;
+ $('ort').textContent=`${OUT[s.o]}: bit ${s.o} is ${+o}, ${o?'internal LED lit, contact closed.':'internal LED dark, contact open.'}`;
+ bits('b1',A);bits('b2',B);$('r1').textContent=`${hx(A)} = ${hx(reg(A),3)}`;$('r2').textContent=`${hx(B)} = ${hx(reg(B),3)}`;$('r3').textContent=`${hx(O)} = ${hx(s.out,2)}`;
+ $('on').textContent='On now: '+(OUT.filter((_,b)=>s.out>>b&1).join(', ')||'none');
+}
+const NM={[A]:'REG_SYSTEM_STATUS_AGGREGATE',[B]:'REG_STATUS_AGGREGATE1',[O]:'REG_MACHINE_STATUS_OUT'};
+const read=a=>{const v=a===O?s.out:reg(a);say(`${hx(a)} ${NM[a]} = ${hx(v)} (${v})`);IN.forEach(([n,r],i)=>r===a&&say(`    ${n}(${s.sw[i]?'vcc':'gnd'})`))};
+const write=v=>{const p=s.out,c=v^p;s.out=v;if(c)s.o=31-Math.clz32(c&v||c);draw();say(`before: ${hx(p)}   wrote: ${hx(v)}   readback: ${hx(v)}\nOK`)};
+const stop=()=>{clearInterval(timer);timer=0;$('walk').textContent='Test outputs one by one'};
+const num=t=>/^(0x[0-9a-f]+|\d+)$/i.test(t||'')?Number(t):NaN;
+function run(line){
+ say('$ python3 reg_socket.py '+line);const [c,...a]=line.split(/\s+/),n=a.map(num);
+ if(c==='r'&&a.length)return n.forEach((x,k)=>NM[x]?read(x):say(`${a[k]}: not in this simulation. Use ${hx(A)}, ${hx(B)} or ${hx(O)}`));
+ if(c==='w'&&a.length===2){if(n[0]===A||n[0]===B)return say(`REFUSED: ${hx(n[0])} is READ-ONLY`);if(n[0]!==O)return say(`This simulation writes only ${hx(O)}`);if(!(n[1]>=0&&n[1]<=127))return say('Use a value from 0x0 to 0x7F (bits 0 to 6)');return write(n[1])}
+ say('usage: r <address> [...]  or  w <address> <value>');
+}
+IN.forEach((_,i)=>$('s'+i).onclick=()=>{s.sw[i]=!s.sw[i];s.i=i;draw()});
+OUT.forEach((_,b)=>$('o'+b).onclick=()=>{stop();s.o=b;const v=s.out^1<<b;run(`w ${hx(O)} 0x${v.toString(16).toUpperCase()}`)});
+$('f').onsubmit=e=>{e.preventDefault();stop();const l=$('cmd').value.trim().replace(/^(sudo\s+)?(python3?\s+)?(\S*reg_socket\.py\s+)?/,'');if(l)run(l)};
+$('rd').onclick=()=>run(`r ${hx(A)} ${hx(B)}`);$('off').onclick=()=>{stop();run(`w ${hx(O)} 0x0`)};
+$('walk').onclick=()=>{if(timer)return stop();let b=0;const go=()=>{if(b>6){stop();return run(`w ${hx(O)} 0x0`)}run(`w ${hx(O)} 0x${(1<<b++).toString(16)}`)};go();timer=setInterval(go,1100);$('walk').textContent='Stop test'};
+const start=d=>{const fresh=!d?.sw;if(!fresh){s={...s,...d.s,sw:d.sw};$('cmd').value=d.cmd}draw();fresh?run(`r ${hx(A)}`):say('')};
+const h=window.claude?.hot;h?.snapshot?.(()=>({sw:s.sw,s,cmd:$('cmd').value}));h?.ready?h.ready(start):start(h?.data??{});
+}</script></body></html>
