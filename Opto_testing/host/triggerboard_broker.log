@@ -1,0 +1,777 @@
+[2026-10-03 09:37:29] register map loaded from config/register_map.cfg
+[2026-10-03 09:37:29] broker link open, starting app-layer server on /tmp/triggerboard_broker.sock
+[2026-10-03 09:37:29] broker app-layer server listening on /tmp/triggerboard_broker.sock
+[2026-10-03 09:40:40] client connected, fd=12, slot=0
+[2026-10-03 09:40:41] client fd=12 disconnected (closed by peer)
+[2026-10-03 09:50:08] register map loaded from config/register_map.cfg
+[2026-10-03 09:50:08] broker link open, starting app-layer server on /tmp/triggerboard_broker.sock
+[2026-10-03 09:50:08] broker app-layer server listening on /tmp/triggerboard_broker.sock
+[2026-10-03 09:55:00] register map loaded from config/register_map.cfg
+[2026-10-03 09:55:00] broker link open, starting app-layer server on /tmp/triggerboard_broker.sock
+[2026-10-03 09:55:00] broker app-layer server listening on /tmp/triggerboard_broker.sock
+[2026-10-03 09:55:20] client connected, fd=12, slot=0
+[2026-10-03 09:55:21] client fd=12 disconnected (closed by peer)
+[2026-10-12 18:56:20] register map loaded from config/register_map.cfg
+[2026-10-12 18:56:20] broker link open, starting app-layer server on /tmp/triggerboard_broker.sock
+[2026-10-12 18:56:20] broker app-layer server listening on /tmp/triggerboard_broker.sock
+[2026-10-12 18:57:35] client connected, fd=12, slot=0
+[2026-10-12 19:01:56] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-12 19:02:06] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-12 20:23:34] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-12 20:23:44] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 20:26:02] register map loaded from config/register_map.cfg
+[2026-10-13 20:26:02] broker link open, starting app-layer server on /tmp/triggerboard_broker.sock
+[2026-10-13 20:26:02] broker app-layer server listening on /tmp/triggerboard_broker.sock
+[2026-10-13 20:26:31] client connected, fd=12, slot=0
+[2026-10-13 20:42:36] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 20:42:46] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 20:42:56] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 20:43:06] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 20:43:16] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 20:43:26] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 20:43:36] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 20:43:46] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 20:43:56] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 20:44:06] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 20:44:16] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 20:44:26] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 20:44:36] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 20:44:46] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 20:44:56] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 20:45:06] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 20:45:16] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 20:45:26] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 20:45:36] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 20:45:46] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 20:45:56] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 20:46:06] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 20:46:16] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 21:05:51] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 21:06:01] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 21:06:08] client fd=12 disconnected (closed by peer)
+[2026-10-13 21:06:11] broker app-layer server shutting down
+[2026-10-13 21:06:11] broker link closed, exiting (rc=0)
+[2026-10-13 21:38:22] register map loaded from config/register_map.cfg
+[2026-10-13 21:38:22] broker link open, starting app-layer server on /tmp/triggerboard_broker.sock
+[2026-10-13 21:38:22] broker app-layer server listening on /tmp/triggerboard_broker.sock
+[2026-10-13 21:38:29] client connected, fd=12, slot=0
+[2026-10-13 22:18:45] client connected, fd=13, slot=1
+[2026-10-13 22:32:25] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:32:35] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:32:45] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:32:55] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:33:05] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:33:15] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:33:25] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:33:35] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:33:45] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:33:55] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:34:05] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:34:15] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:34:25] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:34:35] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:34:45] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:34:55] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:35:05] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:35:15] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:35:25] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:35:35] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:35:45] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:35:55] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:36:05] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:36:15] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:36:25] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:36:35] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:36:45] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:36:55] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:37:05] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:37:15] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:37:25] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:37:35] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:37:45] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:37:55] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:38:05] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:38:15] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:38:25] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:38:35] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 22:38:45] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 23:50:53] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 23:51:03] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 23:51:13] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 23:51:23] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 23:51:33] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 23:51:43] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 23:51:53] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 23:52:03] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-13 23:52:10] client fd=13 disconnected (closed by peer)
+[2026-10-14 11:39:46] register map loaded from config/register_map.cfg
+[2026-10-14 11:39:46] broker link open, starting app-layer server on /tmp/triggerboard_broker.sock
+[2026-10-14 11:39:46] broker app-layer server listening on /tmp/triggerboard_broker.sock
+[2026-10-14 11:40:06] client connected, fd=12, slot=0
+[2026-10-14 11:41:27] client fd=12 disconnected (closed by peer)
+[2026-10-14 11:41:35] client connected, fd=12, slot=0
+[2026-10-14 11:45:59] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:46:09] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:46:19] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:46:29] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:46:39] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:46:49] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:46:59] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:47:09] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:47:19] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:47:29] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:47:39] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:47:49] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:47:59] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:48:09] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:48:19] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:48:29] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:48:39] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:48:49] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:48:59] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:49:09] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:49:19] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:49:29] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:49:39] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:49:49] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:49:59] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:50:09] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:50:19] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:50:29] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:50:39] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:50:49] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:50:59] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:51:09] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:51:19] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:51:29] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:51:39] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:51:49] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:51:59] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:52:09] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:52:19] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:52:29] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:52:39] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:52:49] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:52:59] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:53:09] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:53:19] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:53:29] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:53:39] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:53:49] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:53:59] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:54:09] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:54:19] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:54:29] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:54:39] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:54:49] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:54:59] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:55:09] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:55:19] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:55:29] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:55:39] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:55:49] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:55:59] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:56:09] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:56:19] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:56:29] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:56:39] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:56:49] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:56:59] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:57:09] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:57:19] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:57:29] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 11:57:49] client fd=12 disconnected (closed by peer)
+[2026-10-14 11:58:02] broker app-layer server shutting down
+[2026-10-14 11:58:02] broker link closed, exiting (rc=0)
+[2026-10-14 11:58:03] register map loaded from config/register_map.cfg
+[2026-10-14 11:58:03] broker link open, starting app-layer server on /tmp/triggerboard_broker.sock
+[2026-10-14 11:58:03] broker app-layer server listening on /tmp/triggerboard_broker.sock
+[2026-10-14 11:58:18] client connected, fd=12, slot=0
+[2026-10-14 13:00:20] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 13:00:30] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 13:00:40] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 13:00:50] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 21:22:04] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 21:22:14] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-14 21:22:24] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-16 13:01:13] register map loaded from config/register_map.cfg
+[2026-10-16 13:01:13] broker link open, starting app-layer server on /tmp/triggerboard_broker.sock
+[2026-10-16 13:01:13] broker app-layer server listening on /tmp/triggerboard_broker.sock
+[2026-10-16 13:01:49] client connected, fd=12, slot=0
+[2026-10-16 19:27:25] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-16 19:27:35] write (opcode 0x04) failed: LINK_DOWN
+[2026-10-16 19:27:45] write (opcode 0x04) failed: LINK_DOWN
+                                                                                                                        [2026-11-27 14:26:11] register map loaded from config/register_map.cfg
+[2026-11-27 14:26:11] broker link open, starting app-layer server on /tmp/triggerboard_broker.sock
+[2026-11-27 14:26:11] broker app-layer server listening on /tmp/triggerboard_broker.sock
+[2026-11-27 14:27:38] client connected, fd=12, slot=0
+[2026-11-27 14:33:47] client fd=12 disconnected (closed by peer)
+[2026-11-27 16:37:14] register map loaded from config/register_map.cfg
+[2026-11-27 16:37:14] broker link open, starting app-layer server on /tmp/triggerboard_broker.sock
+[2026-11-27 16:37:14] broker app-layer server listening on /tmp/triggerboard_broker.sock
+[2026-11-27 16:42:55] client connected, fd=12, slot=0
+[2026-11-27 16:42:55] client fd=12 disconnected (closed by peer)
+[2026-11-27 16:46:09] client connected, fd=12, slot=0
+[2026-11-27 16:46:09] client fd=12 disconnected (closed by peer)
+[2026-11-27 16:50:17] client connected, fd=12, slot=0
+[2026-11-27 16:50:17] client fd=12 disconnected (closed by peer)
+[2026-11-27 16:54:32] client connected, fd=12, slot=0
+[2026-11-27 16:54:33] client fd=12 disconnected (closed by peer)
+[2026-11-27 16:54:56] client connected, fd=12, slot=0
+[2026-11-27 16:54:56] client fd=12 disconnected (closed by peer)
+[2026-11-27 16:57:42] client connected, fd=12, slot=0
+[2026-11-27 16:57:42] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:00:51] client connected, fd=12, slot=0
+[2026-11-27 17:00:51] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:04:35] client connected, fd=12, slot=0
+[2026-11-27 17:04:35] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:05:17] client connected, fd=12, slot=0
+[2026-11-27 17:05:17] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:06:54] client connected, fd=12, slot=0
+[2026-11-27 17:06:54] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:08:36] client connected, fd=12, slot=0
+[2026-11-27 17:08:36] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:09:58] client connected, fd=12, slot=0
+[2026-11-27 17:09:58] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:10:31] client connected, fd=12, slot=0
+[2026-11-27 17:10:31] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:11:25] client connected, fd=12, slot=0
+[2026-11-27 17:11:25] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:11:37] client connected, fd=12, slot=0
+[2026-11-27 17:11:37] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:12:29] client connected, fd=12, slot=0
+[2026-11-27 17:12:29] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:13:13] client connected, fd=12, slot=0
+[2026-11-27 17:13:13] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:14:21] client connected, fd=12, slot=0
+[2026-11-27 17:14:21] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:14:59] client connected, fd=12, slot=0
+[2026-11-27 17:14:59] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:16:05] client connected, fd=12, slot=0
+[2026-11-27 17:16:05] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:17:54] client connected, fd=12, slot=0
+[2026-11-27 17:17:54] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:18:46] client connected, fd=12, slot=0
+[2026-11-27 17:18:46] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:19:51] client connected, fd=12, slot=0
+[2026-11-27 17:19:51] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:21:16] client connected, fd=12, slot=0
+[2026-11-27 17:21:16] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:24:12] client connected, fd=12, slot=0
+[2026-11-27 17:24:12] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:26:40] client connected, fd=12, slot=0
+[2026-11-27 17:26:40] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:27:54] client connected, fd=12, slot=0
+[2026-11-27 17:27:54] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:28:22] client connected, fd=12, slot=0
+[2026-11-27 17:28:22] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:28:36] client connected, fd=12, slot=0
+[2026-11-27 17:28:36] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:28:53] client connected, fd=12, slot=0
+[2026-11-27 17:28:53] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:29:39] client connected, fd=12, slot=0
+[2026-11-27 17:29:39] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:29:50] client connected, fd=12, slot=0
+[2026-11-27 17:29:50] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:30:02] client connected, fd=12, slot=0
+[2026-11-27 17:30:02] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:30:54] client connected, fd=12, slot=0
+[2026-11-27 17:30:54] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:30:57] client connected, fd=12, slot=0
+[2026-11-27 17:30:57] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:31:07] client connected, fd=12, slot=0
+[2026-11-27 17:31:07] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:31:50] client connected, fd=12, slot=0
+[2026-11-27 17:31:50] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:32:03] client connected, fd=12, slot=0
+[2026-11-27 17:32:03] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:33:13] client connected, fd=12, slot=0
+[2026-11-27 17:33:13] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:33:47] client connected, fd=12, slot=0
+[2026-11-27 17:33:47] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:34:16] client connected, fd=12, slot=0
+[2026-11-27 17:34:16] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:34:20] client connected, fd=12, slot=0
+[2026-11-27 17:34:20] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:40:19] client connected, fd=12, slot=0
+[2026-11-27 17:40:25] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:44:13] client connected, fd=12, slot=0
+[2026-11-27 17:44:18] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:45:23] client connected, fd=12, slot=0
+[2026-11-27 17:45:23] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:45:32] client connected, fd=12, slot=0
+[2026-11-27 17:45:32] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:45:37] client connected, fd=12, slot=0
+[2026-11-27 17:45:37] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:48:24] client connected, fd=12, slot=0
+[2026-11-27 17:48:24] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:49:26] client connected, fd=12, slot=0
+[2026-11-27 17:49:26] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:49:33] client connected, fd=12, slot=0
+[2026-11-27 17:49:33] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:49:35] client connected, fd=12, slot=0
+[2026-11-27 17:49:35] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:49:36] client connected, fd=12, slot=0
+[2026-11-27 17:49:36] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:49:37] client connected, fd=12, slot=0
+[2026-11-27 17:49:37] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:49:38] client connected, fd=12, slot=0
+[2026-11-27 17:49:38] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:49:38] client connected, fd=12, slot=0
+[2026-11-27 17:49:38] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:49:39] client connected, fd=12, slot=0
+[2026-11-27 17:49:39] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:49:40] client connected, fd=12, slot=0
+[2026-11-27 17:49:40] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:49:42] client connected, fd=12, slot=0
+[2026-11-27 17:49:42] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:49:47] client connected, fd=12, slot=0
+[2026-11-27 17:49:47] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:49:48] client connected, fd=12, slot=0
+[2026-11-27 17:49:48] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:49:56] client connected, fd=12, slot=0
+[2026-11-27 17:49:56] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:50:05] client connected, fd=12, slot=0
+[2026-11-27 17:50:05] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:50:13] client connected, fd=12, slot=0
+[2026-11-27 17:50:13] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:50:15] client connected, fd=12, slot=0
+[2026-11-27 17:50:15] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:50:17] client connected, fd=12, slot=0
+[2026-11-27 17:50:17] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:50:18] client connected, fd=12, slot=0
+[2026-11-27 17:50:18] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:50:23] client connected, fd=12, slot=0
+[2026-11-27 17:50:23] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:50:36] client connected, fd=12, slot=0
+[2026-11-27 17:50:36] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:50:51] client connected, fd=12, slot=0
+[2026-11-27 17:50:51] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:50:56] client connected, fd=12, slot=0
+[2026-11-27 17:50:56] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:52:38] client connected, fd=12, slot=0
+[2026-11-27 17:52:38] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:52:42] client connected, fd=12, slot=0
+[2026-11-27 17:52:42] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:52:45] client connected, fd=12, slot=0
+[2026-11-27 17:52:45] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:52:47] client connected, fd=12, slot=0
+[2026-11-27 17:52:47] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:52:47] client connected, fd=12, slot=0
+[2026-11-27 17:52:47] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:52:48] client connected, fd=12, slot=0
+[2026-11-27 17:52:48] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:52:49] client connected, fd=12, slot=0
+[2026-11-27 17:52:49] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:53:46] client connected, fd=12, slot=0
+[2026-11-27 17:53:46] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:53:50] client connected, fd=12, slot=0
+[2026-11-27 17:53:50] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:53:53] client connected, fd=12, slot=0
+[2026-11-27 17:53:53] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:53:55] client connected, fd=12, slot=0
+[2026-11-27 17:53:55] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:28] client connected, fd=12, slot=0
+[2026-11-27 17:54:28] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:31] client connected, fd=12, slot=0
+[2026-11-27 17:54:31] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:32] client connected, fd=12, slot=0
+[2026-11-27 17:54:32] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:33] client connected, fd=12, slot=0
+[2026-11-27 17:54:33] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:33] client connected, fd=12, slot=0
+[2026-11-27 17:54:34] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:34] client connected, fd=12, slot=0
+[2026-11-27 17:54:34] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:35] client connected, fd=12, slot=0
+[2026-11-27 17:54:35] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:35] client connected, fd=12, slot=0
+[2026-11-27 17:54:35] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:36] client connected, fd=12, slot=0
+[2026-11-27 17:54:36] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:36] client connected, fd=12, slot=0
+[2026-11-27 17:54:37] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:37] client connected, fd=12, slot=0
+[2026-11-27 17:54:37] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:38] client connected, fd=12, slot=0
+[2026-11-27 17:54:38] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:38] client connected, fd=12, slot=0
+[2026-11-27 17:54:38] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:39] client connected, fd=12, slot=0
+[2026-11-27 17:54:39] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:40] client connected, fd=12, slot=0
+[2026-11-27 17:54:40] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:40] client connected, fd=12, slot=0
+[2026-11-27 17:54:40] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:41] client connected, fd=12, slot=0
+[2026-11-27 17:54:41] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:41] client connected, fd=12, slot=0
+[2026-11-27 17:54:41] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:42] client connected, fd=12, slot=0
+[2026-11-27 17:54:42] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:43] client connected, fd=12, slot=0
+[2026-11-27 17:54:43] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:55] client connected, fd=12, slot=0
+[2026-11-27 17:54:55] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:56] client connected, fd=12, slot=0
+[2026-11-27 17:54:56] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:57] client connected, fd=12, slot=0
+[2026-11-27 17:54:57] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:58] client connected, fd=12, slot=0
+[2026-11-27 17:54:58] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:58] client connected, fd=12, slot=0
+[2026-11-27 17:54:59] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:54:59] client connected, fd=12, slot=0
+[2026-11-27 17:54:59] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:00] client connected, fd=12, slot=0
+[2026-11-27 17:55:00] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:00] client connected, fd=12, slot=0
+[2026-11-27 17:55:00] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:01] client connected, fd=12, slot=0
+[2026-11-27 17:55:01] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:02] client connected, fd=12, slot=0
+[2026-11-27 17:55:02] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:02] client connected, fd=12, slot=0
+[2026-11-27 17:55:02] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:03] client connected, fd=12, slot=0
+[2026-11-27 17:55:03] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:07] client connected, fd=12, slot=0
+[2026-11-27 17:55:07] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:11] client connected, fd=12, slot=0
+[2026-11-27 17:55:11] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:12] client connected, fd=12, slot=0
+[2026-11-27 17:55:12] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:13] client connected, fd=12, slot=0
+[2026-11-27 17:55:13] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:13] client connected, fd=12, slot=0
+[2026-11-27 17:55:13] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:14] client connected, fd=12, slot=0
+[2026-11-27 17:55:14] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:15] client connected, fd=12, slot=0
+[2026-11-27 17:55:15] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:16] client connected, fd=12, slot=0
+[2026-11-27 17:55:16] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:16] client connected, fd=12, slot=0
+[2026-11-27 17:55:16] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:17] client connected, fd=12, slot=0
+[2026-11-27 17:55:17] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:18] client connected, fd=12, slot=0
+[2026-11-27 17:55:18] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:18] client connected, fd=12, slot=0
+[2026-11-27 17:55:18] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:19] client connected, fd=12, slot=0
+[2026-11-27 17:55:19] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:19] client connected, fd=12, slot=0
+[2026-11-27 17:55:20] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:20] client connected, fd=12, slot=0
+[2026-11-27 17:55:20] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:21] client connected, fd=12, slot=0
+[2026-11-27 17:55:21] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:22] client connected, fd=12, slot=0
+[2026-11-27 17:55:22] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:23] client connected, fd=12, slot=0
+[2026-11-27 17:55:23] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:23] client connected, fd=12, slot=0
+[2026-11-27 17:55:23] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:24] client connected, fd=12, slot=0
+[2026-11-27 17:55:24] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:25] client connected, fd=12, slot=0
+[2026-11-27 17:55:25] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:25] client connected, fd=12, slot=0
+[2026-11-27 17:55:25] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:26] client connected, fd=12, slot=0
+[2026-11-27 17:55:26] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:28] client connected, fd=12, slot=0
+[2026-11-27 17:55:28] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:30] client connected, fd=12, slot=0
+[2026-11-27 17:55:30] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:33] client connected, fd=12, slot=0
+[2026-11-27 17:55:33] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:34] client connected, fd=12, slot=0
+[2026-11-27 17:55:34] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:36] client connected, fd=12, slot=0
+[2026-11-27 17:55:36] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:50] client connected, fd=12, slot=0
+[2026-11-27 17:55:50] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:51] client connected, fd=12, slot=0
+[2026-11-27 17:55:51] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:52] client connected, fd=12, slot=0
+[2026-11-27 17:55:52] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:52] client connected, fd=12, slot=0
+[2026-11-27 17:55:52] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:53] client connected, fd=12, slot=0
+[2026-11-27 17:55:53] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:54] client connected, fd=12, slot=0
+[2026-11-27 17:55:54] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:55] client connected, fd=12, slot=0
+[2026-11-27 17:55:55] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:56] client connected, fd=12, slot=0
+[2026-11-27 17:55:56] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:57] client connected, fd=12, slot=0
+[2026-11-27 17:55:57] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:57] client connected, fd=12, slot=0
+[2026-11-27 17:55:57] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:55:59] client connected, fd=12, slot=0
+[2026-11-27 17:55:59] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:00] client connected, fd=12, slot=0
+[2026-11-27 17:56:00] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:01] client connected, fd=12, slot=0
+[2026-11-27 17:56:01] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:01] client connected, fd=12, slot=0
+[2026-11-27 17:56:01] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:02] client connected, fd=12, slot=0
+[2026-11-27 17:56:02] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:02] client connected, fd=12, slot=0
+[2026-11-27 17:56:02] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:03] client connected, fd=12, slot=0
+[2026-11-27 17:56:03] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:04] client connected, fd=12, slot=0
+[2026-11-27 17:56:04] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:04] client connected, fd=12, slot=0
+[2026-11-27 17:56:04] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:05] client connected, fd=12, slot=0
+[2026-11-27 17:56:05] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:06] client connected, fd=12, slot=0
+[2026-11-27 17:56:06] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:06] client connected, fd=12, slot=0
+[2026-11-27 17:56:06] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:07] client connected, fd=12, slot=0
+[2026-11-27 17:56:07] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:07] client connected, fd=12, slot=0
+[2026-11-27 17:56:07] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:08] client connected, fd=12, slot=0
+[2026-11-27 17:56:08] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:09] client connected, fd=12, slot=0
+[2026-11-27 17:56:09] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:09] client connected, fd=12, slot=0
+[2026-11-27 17:56:09] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:10] client connected, fd=12, slot=0
+[2026-11-27 17:56:10] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:11] client connected, fd=12, slot=0
+[2026-11-27 17:56:11] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:11] client connected, fd=12, slot=0
+[2026-11-27 17:56:11] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:13] client connected, fd=12, slot=0
+[2026-11-27 17:56:13] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:14] client connected, fd=12, slot=0
+[2026-11-27 17:56:14] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:15] client connected, fd=12, slot=0
+[2026-11-27 17:56:15] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:17] client connected, fd=12, slot=0
+[2026-11-27 17:56:17] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:18] client connected, fd=12, slot=0
+[2026-11-27 17:56:18] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:19] client connected, fd=12, slot=0
+[2026-11-27 17:56:19] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:20] client connected, fd=12, slot=0
+[2026-11-27 17:56:20] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:21] client connected, fd=12, slot=0
+[2026-11-27 17:56:21] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:22] client connected, fd=12, slot=0
+[2026-11-27 17:56:22] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:24] client connected, fd=12, slot=0
+[2026-11-27 17:56:24] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:25] client connected, fd=12, slot=0
+[2026-11-27 17:56:25] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:26] client connected, fd=12, slot=0
+[2026-11-27 17:56:26] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:27] client connected, fd=12, slot=0
+[2026-11-27 17:56:27] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:28] client connected, fd=12, slot=0
+[2026-11-27 17:56:28] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:29] client connected, fd=12, slot=0
+[2026-11-27 17:56:29] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:31] client connected, fd=12, slot=0
+[2026-11-27 17:56:31] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:32] client connected, fd=12, slot=0
+[2026-11-27 17:56:32] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:56:33] client connected, fd=12, slot=0
+[2026-11-27 17:56:33] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:57:42] client connected, fd=12, slot=0
+[2026-11-27 17:57:42] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:57:45] client connected, fd=12, slot=0
+[2026-11-27 17:57:45] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:57:48] client connected, fd=12, slot=0
+[2026-11-27 17:57:48] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:57:49] client connected, fd=12, slot=0
+[2026-11-27 17:57:49] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:57:49] client connected, fd=12, slot=0
+[2026-11-27 17:57:49] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:57:50] client connected, fd=12, slot=0
+[2026-11-27 17:57:50] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:57:51] client connected, fd=12, slot=0
+[2026-11-27 17:57:51] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:57:51] client connected, fd=12, slot=0
+[2026-11-27 17:57:51] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:57:52] client connected, fd=12, slot=0
+[2026-11-27 17:57:52] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:57:52] client connected, fd=12, slot=0
+[2026-11-27 17:57:52] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:57:53] client connected, fd=12, slot=0
+[2026-11-27 17:57:53] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:57:54] client connected, fd=12, slot=0
+[2026-11-27 17:57:54] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:57:55] client connected, fd=12, slot=0
+[2026-11-27 17:57:55] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:57:56] client connected, fd=12, slot=0
+[2026-11-27 17:57:56] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:57:57] client connected, fd=12, slot=0
+[2026-11-27 17:57:57] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:00] client connected, fd=12, slot=0
+[2026-11-27 17:58:00] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:02] client connected, fd=12, slot=0
+[2026-11-27 17:58:02] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:03] client connected, fd=12, slot=0
+[2026-11-27 17:58:03] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:04] client connected, fd=12, slot=0
+[2026-11-27 17:58:04] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:05] client connected, fd=12, slot=0
+[2026-11-27 17:58:05] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:05] client connected, fd=12, slot=0
+[2026-11-27 17:58:05] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:06] client connected, fd=12, slot=0
+[2026-11-27 17:58:06] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:07] client connected, fd=12, slot=0
+[2026-11-27 17:58:07] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:08] client connected, fd=12, slot=0
+[2026-11-27 17:58:08] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:09] client connected, fd=12, slot=0
+[2026-11-27 17:58:09] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:10] client connected, fd=12, slot=0
+[2026-11-27 17:58:10] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:11] client connected, fd=12, slot=0
+[2026-11-27 17:58:11] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:12] client connected, fd=12, slot=0
+[2026-11-27 17:58:12] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:13] client connected, fd=12, slot=0
+[2026-11-27 17:58:13] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:14] client connected, fd=12, slot=0
+[2026-11-27 17:58:14] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:14] client connected, fd=12, slot=0
+[2026-11-27 17:58:15] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:15] client connected, fd=12, slot=0
+[2026-11-27 17:58:15] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:16] client connected, fd=12, slot=0
+[2026-11-27 17:58:16] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:17] client connected, fd=12, slot=0
+[2026-11-27 17:58:17] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:19] client connected, fd=12, slot=0
+[2026-11-27 17:58:19] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:19] client connected, fd=12, slot=0
+[2026-11-27 17:58:19] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:20] client connected, fd=12, slot=0
+[2026-11-27 17:58:20] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:21] client connected, fd=12, slot=0
+[2026-11-27 17:58:21] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:22] client connected, fd=12, slot=0
+[2026-11-27 17:58:22] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:23] client connected, fd=12, slot=0
+[2026-11-27 17:58:23] client fd=12 disconnected (closed by peer)
+[2026-11-27 17:58:23] client connected, fd=12, slot=0
+[2026-11-27 17:58:23] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:04:18] client connected, fd=12, slot=0
+[2026-11-27 18:04:19] raw read (addr=0x41270000) failed: TIMEOUT
+[2026-11-27 18:04:19] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:24:56] register map loaded from config/register_map.cfg
+[2026-11-27 18:24:56] broker link open, starting app-layer server on /tmp/triggerboard_broker.sock
+[2026-11-27 18:24:56] broker app-layer server listening on /tmp/triggerboard_broker.sock
+[2026-11-27 18:28:26] client connected, fd=12, slot=0
+[2026-11-27 18:28:26] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:28:47] client connected, fd=12, slot=0
+[2026-11-27 18:28:47] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:28:49] client connected, fd=12, slot=0
+[2026-11-27 18:28:49] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:28:50] client connected, fd=12, slot=0
+[2026-11-27 18:28:50] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:28:51] client connected, fd=12, slot=0
+[2026-11-27 18:28:51] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:28:52] client connected, fd=12, slot=0
+[2026-11-27 18:28:52] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:28:53] client connected, fd=12, slot=0
+[2026-11-27 18:28:53] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:28:54] client connected, fd=12, slot=0
+[2026-11-27 18:28:54] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:28:55] client connected, fd=12, slot=0
+[2026-11-27 18:28:55] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:28:56] client connected, fd=12, slot=0
+[2026-11-27 18:28:56] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:28:56] client connected, fd=12, slot=0
+[2026-11-27 18:28:56] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:28:58] client connected, fd=12, slot=0
+[2026-11-27 18:28:58] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:28:59] client connected, fd=12, slot=0
+[2026-11-27 18:28:59] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:29:39] client connected, fd=12, slot=0
+[2026-11-27 18:29:39] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:29:40] client connected, fd=12, slot=0
+[2026-11-27 18:29:40] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:29:50] client connected, fd=12, slot=0
+[2026-11-27 18:29:50] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:30:01] client connected, fd=12, slot=0
+[2026-11-27 18:30:01] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:30:56] client connected, fd=12, slot=0
+[2026-11-27 18:30:56] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:31:01] client connected, fd=12, slot=0
+[2026-11-27 18:31:01] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:31:03] client connected, fd=12, slot=0
+[2026-11-27 18:31:03] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:31:03] client connected, fd=12, slot=0
+[2026-11-27 18:31:03] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:31:04] client connected, fd=12, slot=0
+[2026-11-27 18:31:04] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:31:04] client connected, fd=12, slot=0
+[2026-11-27 18:31:04] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:31:05] client connected, fd=12, slot=0
+[2026-11-27 18:31:05] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:31:05] client connected, fd=12, slot=0
+[2026-11-27 18:31:05] client fd=12 disconnected (closed by peer)
+[2026-11-27 18:31:05] client connected, fd=12, slot=0
+[2026-11-27 18:31:05] client fd=12 disconnected (closed by peer)
+[2026-12-29 20:30:03] register map loaded from config/register_map.cfg
+[2026-12-29 20:30:03] broker link open, starting app-layer server on /tmp/triggerboard_broker.sock
+[2026-12-29 20:30:03] broker app-layer server listening on /tmp/triggerboard_broker.sock
+[2026-12-29 20:30:41] client connected, fd=12, slot=0
+[2026-12-29 20:30:41] client fd=12 disconnected (closed by peer)
+[2026-12-29 20:35:25] client connected, fd=12, slot=0
+[2026-12-29 20:35:25] client fd=12 disconnected (closed by peer)
+[2026-12-29 20:39:10] client connected, fd=12, slot=0
+[2026-12-29 20:39:10] client fd=12 disconnected (closed by peer)
+[2026-12-29 20:45:19] client connected, fd=12, slot=0
+[2026-12-29 20:45:19] client fd=12 disconnected (closed by peer)
+[2026-12-29 20:46:17] client connected, fd=12, slot=0
+[2026-12-29 20:46:17] client fd=12 disconnected (closed by peer)
+[2026-12-29 20:49:48] client connected, fd=12, slot=0
+[2026-12-29 20:49:48] client fd=12 disconnected (closed by peer)
+[2026-12-29 21:00:35] client connected, fd=12, slot=0
+[2026-12-29 21:00:35] client fd=12 disconnected (closed by peer)
+[2026-12-29 21:01:51] client connected, fd=12, slot=0
+[2026-12-29 21:01:51] client fd=12 disconnected (closed by peer)
+[2026-12-29 21:02:17] client connected, fd=12, slot=0
+[2026-12-29 21:02:17] client fd=12 disconnected (closed by peer)
+[2026-12-29 21:04:13] client connected, fd=12, slot=0
+[2026-12-29 21:04:13] client fd=12 disconnected (closed by peer)
+[2026-12-29 21:05:06] client connected, fd=12, slot=0
+[2026-12-29 21:05:06] client fd=12 disconnected (closed by peer)
+[2026-12-29 21:08:24] client connected, fd=12, slot=0
+[2026-12-29 21:08:36] client fd=12 disconnected (closed by peer)
+[2026-12-29 21:13:00] client connected, fd=12, slot=0
+[2026-12-29 21:13:04] client fd=12 disconnected (closed by peer)
+[2026-12-29 21:14:13] client connected, fd=12, slot=0
+[2026-12-29 21:14:15] client fd=12 disconnected (closed by peer)
+[2026-12-30 10:13:58] register map loaded from config/register_map.cfg
+[2026-12-30 10:13:58] broker link open, starting app-layer server on /tmp/triggerboard_broker.sock
+[2026-12-30 10:13:58] broker app-layer server listening on /tmp/triggerboard_broker.sock
+[2026-12-30 10:14:47] client connected, fd=12, slot=0
+[2026-12-30 10:14:47] client fd=12 disconnected (closed by peer)
+[2026-12-30 10:15:50] client connected, fd=12, slot=0
+[2026-12-30 10:15:50] client fd=12 disconnected (closed by peer)
+[2026-12-30 10:16:02] client connected, fd=12, slot=0
+[2026-12-30 10:16:02] client fd=12 disconnected (closed by peer)
+[2026-12-30 10:16:32] client connected, fd=12, slot=0
+[2026-12-30 10:16:32] client fd=12 disconnected (closed by peer)
+[2026-12-30 10:19:21] client connected, fd=12, slot=0
+[2026-12-30 10:19:21] client fd=12 disconnected (closed by peer)
+[2026-12-30 10:19:39] client connected, fd=12, slot=0
+[2026-12-30 10:19:39] client fd=12 disconnected (closed by peer)
+[2026-12-30 10:19:49] client connected, fd=12, slot=0
+[2026-12-30 10:19:49] client fd=12 disconnected (closed by peer)
